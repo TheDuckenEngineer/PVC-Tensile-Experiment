@@ -286,3 +286,13 @@ def StressRelaxationRegionSelector(expTime, stress):
     regions = np.array([startIndices, endIndices])
     return regions
 
+
+def Scale(i):
+    if i == 'P2':
+        return 1.84
+    elif i == 'P4':
+        return 1.84
+    elif i == 'P6':
+        return 1.8 
+    else: 
+        return 1.87 

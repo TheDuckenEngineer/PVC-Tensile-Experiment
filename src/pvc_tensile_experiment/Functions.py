@@ -48,8 +48,8 @@ def MaskCheck(folderName, searchRegion, lowerColorLims, useKernel, kernelSize):
                 df.append([cy, cx, i, area])
 
                 # draw contours and their centers
-                cv2.drawContours(frame, cnt, -1, (100, 255, 255), 1)
-                cv2.circle(frame, (cx, cy), 3, (0, 255, 0), -1)
+                cv2.drawContours(frame, cnt, -1, (100, 255, 255), 2)
+                cv2.circle(frame, (cx, cy), 5, (0, 255, 0), -1)
 
         # setp and display the contours and centers
         cv2.namedWindow('Inspection', cv2.WINDOW_NORMAL)
